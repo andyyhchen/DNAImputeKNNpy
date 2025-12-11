@@ -134,23 +134,3 @@ pytest
 pytest --cov=dnaimputeknn
 ```
 
-## Package Information
-
-- **Package**: DNAImputeKNNpy
-- **Version**: 1.0.0
-- **License**: GPL-2
-- **Dependencies**: numpy (>=1.19.0), scipy (>=1.5.0), scikit-learn (>=0.23.0)
-- **Python**: >=3.7
-
-## Citation
-
-If you use this package in your research, please cite appropriately.
-
-## License
-
-This package is licensed under GPL-2.
-
-## Contact
-
-For issues, questions, or contributions, please contact the package maintainer.
-
